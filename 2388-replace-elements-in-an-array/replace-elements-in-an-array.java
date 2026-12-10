@@ -5,14 +5,10 @@ class Solution {
             map.put(nums[i], i);
         }
         for (int[] a : operations) {
-            int o = a[0];
-            int n = a[1];
-
-            int index = map.get(o);
-            nums[index] = n;
-
-            map.remove(o);
-            map.put(n, index);
+            int index = map.get(a[0]);
+            nums[index] = a[1];
+            map.remove(a[0]);
+            map.put(a[1], index);
         }
         return nums;
     }

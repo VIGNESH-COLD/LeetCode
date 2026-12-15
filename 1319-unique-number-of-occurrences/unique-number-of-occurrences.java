@@ -1,7 +1,7 @@
 class Solution {
     public boolean uniqueOccurrences(int[] arr) {
         int[] freq = new int[2002];
-        int[] f = new int[2002];
+        int[] f = new int[1001];
         int n = arr.length;
         for (int i = 0; i < n; i++) {
             freq[arr[i] + 1000]++;

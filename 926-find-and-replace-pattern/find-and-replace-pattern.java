@@ -1,10 +1,10 @@
 class Solution {
     public boolean iso(String s1, String s2) {
-        int[] m1 = new int[123];
-        int[] m2 = new int[123];
+        int[] m1 = new int[26];
+        int[] m2 = new int[26];
         for (int i = 0; i < s1.length(); i++) {
-            char c1 = s1.charAt(i);
-            char c2 = s2.charAt(i);
+            int c1 = s1.charAt(i) - 'a';
+            int c2 = s2.charAt(i) - 'a';
 
             if (m1[c1] != m2[c2])
                 return false;

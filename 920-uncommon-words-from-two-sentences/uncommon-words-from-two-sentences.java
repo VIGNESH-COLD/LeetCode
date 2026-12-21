@@ -10,9 +10,9 @@ class Solution {
         for (String s : s2arr) {
             map.put(s, map.getOrDefault(s, 0) + 1);
         }
-        for (Map.Entry<String, Integer> entry : map.entrySet()) {
-            if (entry.getValue() == 1) {
-                res.add(entry.getKey());
+        for (String w : map.keySet()) {
+            if (map.get(w) == 1) {
+                res.add(w);
             }
         }
         return res.toArray(new String[0]);

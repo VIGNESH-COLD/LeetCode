@@ -6,9 +6,7 @@ class Solution {
         for (; right < s.length(); right++) {
             char ch = s.charAt(right);
             if (map.containsKey(ch)) {
-                if (map.get(ch) >= left) {
-                    left = map.get(ch) + 1;
-                }
+                left = Math.max(left, map.get(ch) + 1);
             }
             max = Math.max(max, right - left + 1);
             map.put(ch, right);

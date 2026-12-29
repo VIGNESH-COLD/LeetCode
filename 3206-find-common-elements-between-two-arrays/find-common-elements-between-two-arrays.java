@@ -10,12 +10,12 @@ class Solution {
             freq2[i]++;
         }
         for (int i = 0; i < nums1.length; i++) {
-            if (freq1[nums1[i]] > 0 && freq2[nums1[i]] > 0) {
+            if (freq2[nums1[i]] > 0) {
                 answer1++;
             }
         }
         for (int i = 0; i < nums2.length; i++) {
-            if (freq2[nums2[i]] > 0 && freq1[nums2[i]] > 0) {
+            if (freq1[nums2[i]] > 0) {
                 answer2++;
             }
         }

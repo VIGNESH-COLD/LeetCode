@@ -8,9 +8,10 @@ class Solution {
             String s = words[i];
             boolean a = true;
             int[] arr = new int[26];
-            for(char k : s.toCharArray()) arr[k-'a']++;
+            for (char k : s.toCharArray())
+                arr[k - 'a']++;
             for (int j = 0; j < s.length(); j++) {
-                if (!(freq[s.charAt(j) - 'a'] >= arr[s.charAt(j)-'a'])) {
+                if (!(freq[s.charAt(j) - 'a'] >= arr[s.charAt(j) - 'a'])) {
                     a = false;
                     break;
                 }

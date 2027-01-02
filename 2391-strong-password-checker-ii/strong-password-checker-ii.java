@@ -3,7 +3,7 @@ class Solution {
         int n = password.length();
         if (n < 8)
             return false;
-        boolean lower = false, upper = false, digit = false, special = false, same = false;
+        boolean lower = false, upper = false, digit = false, special = false;
         for (int i = 0; i < n; i++) {
             char ch = password.charAt(i);
             if (Character.isUpperCase(ch)) {
